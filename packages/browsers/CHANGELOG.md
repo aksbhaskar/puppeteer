@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.4](https://github.com/puppeteer/puppeteer/compare/browsers-v3.3.3...browsers-v3.3.4) (2026-12-23)
+
+
+### 🛠️ Fixes
+
+* **browsers:** do not expand replacement patterns in install --format ([#16008](https://github.com/puppeteer/puppeteer/issues/16008)) ([1b0f121](https://github.com/puppeteer/puppeteer/commit/1b0f121cf32e274f5a361d1b4f2be754aadd216e))
+
 ## [3.3.3](https://github.com/puppeteer/puppeteer/compare/browsers-v3.3.2...browsers-v3.3.3) (2026-12-15)
 
 
